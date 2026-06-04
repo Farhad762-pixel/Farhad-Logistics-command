@@ -486,6 +486,42 @@ input[type="range"]{
   margin-top:16px;
 }
 
+
+.story-box{
+  background:linear-gradient(135deg,rgba(212,168,78,.12),rgba(120,172,203,.08));
+  border:1px solid rgba(212,168,78,.32);
+  padding:18px;
+  margin-top:16px;
+}
+.story-box h4{
+  margin:0 0 10px;
+  color:var(--gold);
+  font-family:var(--serif);
+  font-size:22px;
+}
+.story-box p,.story-box li{color:#d7cbbd}
+.learning-list{
+  margin-top:12px;
+  padding-left:18px;
+}
+.learning-list li{margin:7px 0;color:var(--muted)}
+.example-flow{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  margin-top:13px;
+}
+.example-flow div{
+  background:#252525;
+  border:1px solid var(--line);
+  padding:12px;
+  color:#d9cec0;
+  text-align:center;
+  font-size:13px;
+}
+@media(max-width:950px){.example-flow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.example-flow{grid-template-columns:1fr}}
+
 .evidence{
   background:#211f1d;
   border:1px solid var(--line);
@@ -768,7 +804,7 @@ input[type="range"]{
           Before this course, I thought logistics mainly meant moving goods from one place to another.
           Now I understand that logistics is a full system. A company must plan inventory,
           warehouse operations, transportation, routes, schedules, supplier delays,
-          customer service, and cost together.
+          customer service, and cost together. A small mistake in one area can create a larger problem in another area.
         </p>
         <p>
           The most important idea is <b>trade-off</b>. A company cannot always choose the fastest,
@@ -778,9 +814,19 @@ input[type="range"]{
           speed may improve, but investment cost becomes higher.
         </p>
         <p>
-          This portfolio turns my readings, spreadsheet activities, movie analysis, and LogSim game
-          into five clear logistics concepts.
+          I organized this portfolio like a command center because logistics is about making decisions with limited resources.
+          Each project explains one concept, shows a simple demonstration, connects it with my notes or activity evidence,
+          and explains what I learned in my own words.
         </p>
+        <div class="story-box">
+          <h4>Simple story of my learning</h4>
+          <p>
+            Imagine a company receives customer orders every day. The warehouse must have enough stock, the trucks must be available,
+            the route must be planned, and the delivery must arrive on time. If the warehouse saves money by keeping very low stock,
+            customers may face stockouts. If the company sends many half-empty trucks, it wastes fuel and money. This is why logistics
+            is not one action. It is a chain of connected decisions.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -1029,6 +1075,11 @@ input[type="range"]{
           Feedback helps improve the next decision.
         </p>
         <p>
+          The readings helped me understand the theory. The spreadsheet activities helped me use data to compare problems and policies.
+          The movie analysis helped me see logistics in a creative way. The simulation helped me turn the five logistics stages into a playable system.
+          Together, these projects changed my view of logistics from “moving goods” to “managing connected decisions.”
+        </p>
+        <p>
           The most valuable skill I developed was turning course concepts into simple demonstrations.
           This helped me communicate logistics ideas in a more visual and understandable way.
         </p>
@@ -1068,6 +1119,14 @@ input[type="range"]{
             For example, reducing inventory may lower storage cost, but it can increase stockouts.
             Faster transport can improve customer service, but it can increase cost.
           </p>
+          <div class="story-box">
+            <h4>Example story</h4>
+            <p>
+              A supermarket wants to reduce cost, so it keeps less inventory in the warehouse. At first this looks good because storage cost becomes lower.
+              But when customer demand suddenly increases, the store cannot refill shelves quickly. Now customers are unhappy, emergency delivery is needed,
+              and total cost increases again. This shows why total logistics must look at the whole system, not only one cost.
+            </p>
+          </div>
         </div>
 
         <div class="panel">
@@ -1130,6 +1189,12 @@ input[type="range"]{
             because service may become worse. It cannot only increase speed, because cost may increase.
             The best logistics system connects all decisions together.
           </p>
+          <ul class="learning-list">
+            <li><b>Knowledge:</b> Total logistics means transport, inventory, warehouse, information, cost, and service work as one system.</li>
+            <li><b>Skill:</b> I practiced explaining trade-offs using a simple cost, service, risk, and waste demonstration.</li>
+            <li><b>Example:</b> Low inventory can save money today, but if demand increases, emergency transport and lost sales can make the system worse.</li>
+            <li><b>My conclusion:</b> A good logistics manager should not ask only “Which option is cheapest?” The better question is “Which option gives the best total result?”</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1165,6 +1230,14 @@ input[type="range"]{
             transportation delays, and order errors may not have the same impact.
             Pareto analysis helps identify the most important problems first.
           </p>
+          <div class="story-box">
+            <h4>Example story</h4>
+            <p>
+              Suppose a warehouse manager has twelve problems in one month. It is impossible to solve everything at once.
+              After ranking the incidents, the manager finds that late deliveries, stockouts, and transportation delays create most of the complaints.
+              Instead of wasting time on small issues first, Pareto analysis tells the manager to fix the biggest causes first.
+            </p>
+          </div>
         </div>
 
         <div class="panel">
@@ -1212,6 +1285,12 @@ input[type="range"]{
             If a company fixes the biggest causes first, it can improve performance faster.
             Pareto analysis makes logistics improvement more focused and logical.
           </p>
+          <ul class="learning-list">
+            <li><b>Knowledge:</b> The Pareto idea says a small number of causes can create a large part of the total problem.</li>
+            <li><b>Skill:</b> I practiced ranking problems, calculating percentages, and grouping issues into A, B, and C categories.</li>
+            <li><b>Example:</b> If late deliveries are the largest issue, improving routing and dispatch planning may improve customer service faster than fixing a small paperwork problem.</li>
+            <li><b>My conclusion:</b> Pareto analysis helps logistics managers prioritize with data, not only with opinion.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1247,6 +1326,14 @@ input[type="range"]{
             A buffer system protects service but increases holding cost.
             A balanced policy tries to control both risk and cost.
           </p>
+          <div class="story-box">
+            <h4>Example story</h4>
+            <p>
+              Imagine an online shop sells phone chargers. If it uses a very lean policy, it keeps only a small amount of stock.
+              This saves warehouse space, but if a video makes the product popular suddenly, stock may run out. Customers wait longer or buy from another seller.
+              If the company keeps too much stock, it avoids stockouts but pays more storage cost. This is why safety stock is a protection decision, not just extra inventory.
+            </p>
+          </div>
         </div>
 
         <div class="panel">
@@ -1314,6 +1401,12 @@ input[type="range"]{
             If demand is uncertain or lead time is long, low inventory can create stockouts.
             Safety stock is not just extra stock; it is protection against uncertainty.
           </p>
+          <ul class="learning-list">
+            <li><b>Knowledge:</b> Inventory policy connects demand, lead time, stockout risk, warehouse cost, and service level.</li>
+            <li><b>Skill:</b> I practiced comparing lean, balanced, and buffer policies using cost and risk logic.</li>
+            <li><b>Example:</b> If a supplier delay happens, safety stock gives the company time to continue serving customers.</li>
+            <li><b>My conclusion:</b> The best inventory policy is not always the lowest stock. The best policy depends on demand uncertainty and service goals.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1354,6 +1447,15 @@ input[type="range"]{
             This helped me understand that logistics is often invisible.
             The audience sees the action, but the system behind the action decides whether the mission succeeds.
           </p>
+          <div class="story-box">
+            <h4>How I connected the movie with logistics</h4>
+            <p>
+              In the Hoth scene, the cold planet is not only a battle location. It creates a logistics problem: machines need maintenance,
+              soldiers need heat and food, and evacuation must happen quickly. In the asteroid escape, the main problem becomes route risk,
+              fuel, repair, and emergency decision-making. In Cloud City, the story shows another system: landing access, repair support,
+              local control, trade, and political pressure. These scenes helped me look beyond the characters and see the hidden supply chain.
+            </p>
+          </div>
         </div>
 
         <div class="panel">
@@ -1410,6 +1512,12 @@ input[type="range"]{
             A mission may look like it depends only on brave characters, but it also depends on supplies,
             movement, information, storage, and timing.
           </p>
+          <ul class="learning-list">
+            <li><b>Knowledge:</b> Systems thinking means looking at the invisible parts behind a visible event.</li>
+            <li><b>Skill:</b> I practiced identifying hidden transportation, storage, communication, and supply systems from movie scenes.</li>
+            <li><b>Example:</b> A battle scene needs fuel, weapons, spare parts, medical care, pilots, maintenance crews, and command communication.</li>
+            <li><b>My conclusion:</b> Star Wars helped me understand that power depends on logistics. Without supply systems, even a strong army becomes weak.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1449,6 +1557,17 @@ input[type="range"]{
           <p>
             This is not five separate tasks. It is one connected logistics system.
           </p>
+          <div class="story-box">
+            <h4>Example story</h4>
+            <p>
+              The player starts with a limited budget. If the player buys too little supply in procurement, the frontline becomes weak later.
+              If the player stores supplies in a weak depot, an attack can destroy resources before delivery. If the player chooses a risky route,
+              the convoy may arrive faster, but morale can drop after an ambush. At the end, the feedback report shows how earlier decisions created the final result.
+            </p>
+            <div class="example-flow">
+              <div>Procurement decision</div><div>Storage risk</div><div>Route choice</div><div>Delivery result</div>
+            </div>
+          </div>
         </div>
 
         <div class="panel">
@@ -1522,6 +1641,12 @@ input[type="range"]{
             If the player chooses a fast route, fuel may be saved but attack risk increases.
             Feedback helps improve the next round.
           </p>
+          <ul class="learning-list">
+            <li><b>Knowledge:</b> The five logistics stages are procurement, storage, route planning, transportation/distribution, and feedback.</li>
+            <li><b>Skill:</b> I practiced turning logistics theory into a small interactive simulation using HTML, CSS, and JavaScript.</li>
+            <li><b>Example:</b> A cheap procurement decision may save budget early, but it can reduce morale and make the operation fail later.</li>
+            <li><b>My conclusion:</b> A serious game can teach logistics because the player can feel the result of each decision.</li>
+          </ul>
         </div>
       </div>
     </section>
